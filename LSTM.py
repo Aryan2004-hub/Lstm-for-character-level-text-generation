@@ -1,5 +1,6 @@
 
 # CHARACTER LEVEL TEXT GENERATION USING LSTM
+# Training 
 
 # IMPORT LIBRARIES
 
@@ -25,8 +26,8 @@ EMBEDDING_DIM = 64
 RNN_UNITS = 128
 EPOCHS = 20
 
-DATASET_PATH = r"C:\Users\Aryan Negi\Downloads\train.csv"
-OUTPUT_DIR = r"C:\VM-SOVEREIGN\outputs"
+DATASET_PATH = r""
+OUTPUT_DIR = r""
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
